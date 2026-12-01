@@ -1,5 +1,7 @@
 # Guia de MPPT24 Bootstrap
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Em evolução.
 
 Preparação do arranque dos componentes MPPT24OS.
